@@ -1,0 +1,146 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "report": "घटना रिपोर्ट करें",
+    "permits": "कार्य अनुमति",
+    "calendar": "सुरक्षा कैलेंडर",
+    "analytics": "विश्लेषण",
+    "allIncidents": "सभी घटनाएं",
+    "signOut": "साइन आउट"
+  },
+  "common": {
+    "submit": "जमा करें",
+    "cancel": "रद्द करें",
+    "approve": "स्वीकृत करें",
+    "reject": "अस्वीकार करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "close": "बंद करें",
+    "loading": "लोड हो रहा है...",
+    "noData": "कोई डेटा उपलब्ध नहीं",
+    "refresh": "रीफ्रेश करें",
+    "export": "CSV निर्यात करें",
+    "filters": "उन्नत फ़िल्टर",
+    "reset": "रीसेट",
+    "search": "खोजें",
+    "apply": "फ़िल्टर लागू करें",
+    "back": "वापस",
+    "status": "स्थिति",
+    "severity": "गंभीरता",
+    "department": "विभाग",
+    "date": "तारीख",
+    "action": "कार्रवाई"
+  },
+  "incident": {
+    "title": "घटना का शीर्षक",
+    "description": "विस्तृत विवरण",
+    "location": "विशिष्ट स्थान",
+    "type": "घटना का प्रकार",
+    "types": {
+      "Incident": "सुरक्षा घटना",
+      "Near Miss": "निकट चूक",
+      "Unsafe Condition": "असुरक्षित स्थिति",
+      "Unsafe Act": "असुरक्षित कार्य",
+      "Safety Observation": "सुरक्षा अवलोकन"
+    },
+    "severity": {
+      "Low": "निम्न",
+      "Medium": "मध्यम",
+      "High": "उच्च",
+      "Critical": "गंभीर"
+    },
+    "status": {
+      "Open": "खुला",
+      "In Progress": "प्रगति में",
+      "Resolved": "समाधान हुआ"
+    },
+    "photo": "फोटो साक्ष्य",
+    "submit": "घटना रिपोर्ट जमा करें",
+    "submitting": "रिपोर्ट जमा हो रही है...",
+    "clearDraft": "सहेजा गया ड्राफ्ट साफ़ करें",
+    "reportPage": "सुरक्षा घटना दर्ज करें",
+    "reportSubtitle": "हर घटना या निकट चूक की रिपोर्ट भविष्य की दुर्घटनाओं को रोकती है।"
+  },
+  "ppe": {
+    "title": "PPE अनुपालन जांच",
+    "subtitle": "कृपया पुष्टि करें कि घटना के समय आपने कौन से व्यक्तिगत सुरक्षा उपकरण पहने थे।",
+    "helmet": "सुरक्षा हेलमेट",
+    "shoes": "सुरक्षा जूते",
+    "gloves": "हाथ के दस्ताने",
+    "goggles": "सुरक्षा चश्मा",
+    "jacket": "परावर्तक जैकेट",
+    "proceed": "रिपोर्ट पर आगे बढ़ें",
+    "compliance": "PPE पहने"
+  },
+  "permit": {
+    "title": "कार्य अनुमति",
+    "demoLabel": "डेमो मॉड्यूल — प्रोटोटाइप उद्देश्यों के लिए अनुकरणीय वर्कफ़्लो",
+    "requestNew": "नई अनुमति अनुरोध करें",
+    "types": {
+      "Hot Work": "गर्म कार्य",
+      "Confined Space": "संकुचित स्थान",
+      "Electrical": "विद्युत कार्य",
+      "Working at Height": "ऊंचाई पर कार्य"
+    },
+    "status": {
+      "Pending": "लंबित",
+      "Approved": "स्वीकृत",
+      "Rejected": "अस्वीकृत",
+      "Expired": "समाप्त"
+    },
+    "validFrom": "प्रभावी तिथि",
+    "validTo": "समाप्ति तिथि",
+    "precautions": "सुरक्षा सावधानियां",
+    "workDescription": "कार्य विवरण",
+    "requestedBy": "अनुरोधकर्ता",
+    "approvedBy": "अनुमोदनकर्ता"
+  },
+  "calendar": {
+    "title": "सुरक्षा कैलेंडर",
+    "addEvent": "इवेंट जोड़ें",
+    "eventTypes": {
+      "Fire Drill": "अग्निशमन अभ्यास",
+      "Audit": "ऑडिट",
+      "Toolbox Talk": "टूलबॉक्स चर्चा",
+      "Training": "प्रशिक्षण"
+    },
+    "today": "आज",
+    "prev": "पिछला",
+    "next": "अगला"
+  },
+  "analytics": {
+    "title": "सुरक्षा विश्लेषण और अंतर्दृष्टि",
+    "totalIncidents": "कुल घटनाएं",
+    "openCases": "खुले मामले",
+    "resolved": "समाधान हुए",
+    "criticalRisk": "गंभीर जोखिम",
+    "deptChart": "विभाग अनुसार घटनाएं",
+    "trendChart": "6 माह की घटना प्रवृत्ति",
+    "severityDist": "गंभीरता वितरण",
+    "statusDist": "स्थिति वितरण",
+    "leaderboard": "विभाग सुरक्षा लीडरबोर्ड",
+    "zeroHarm": "शून्य नुकसान प्रगति",
+    "daysSinceCritical": "आखिरी गंभीर घटना के बाद के दिन",
+    "thisMonth": "इस माह",
+    "lastMonth": "पिछले माह",
+    "resolved48h": "48 घंटे में समाधान",
+    "ifr": "IFR",
+    "ltifr": "LTIFR",
+    "manHours": "मानव-घंटे / माह"
+  },
+  "dashboard": {
+    "greeting": "वापस स्वागत है",
+    "myIncidents": "मेरी घटनाएं",
+    "quickReport": "त्वरित रिपोर्ट",
+    "safetyScore": "सुरक्षा स्कोर",
+    "totalReported": "कुल रिपोर्ट",
+    "open": "खुला",
+    "resolved": "समाधान",
+    "inProgress": "प्रगति में"
+  },
+  "language": {
+    "en": "EN",
+    "hi": "हिं"
+  }
+}

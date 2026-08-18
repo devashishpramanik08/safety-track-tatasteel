@@ -1,0 +1,146 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "report": "Report Incident",
+    "permits": "Permits",
+    "calendar": "Safety Calendar",
+    "analytics": "Analytics",
+    "allIncidents": "All Incidents",
+    "signOut": "Sign Out"
+  },
+  "common": {
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "approve": "Approve",
+    "reject": "Reject",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "refresh": "Refresh",
+    "export": "Export CSV",
+    "filters": "Advanced Filters",
+    "reset": "Reset",
+    "search": "Search",
+    "apply": "Apply Filters",
+    "back": "Back",
+    "status": "Status",
+    "severity": "Severity",
+    "department": "Department",
+    "date": "Date",
+    "action": "Action"
+  },
+  "incident": {
+    "title": "Incident Title",
+    "description": "Detailed Description",
+    "location": "Specific Location",
+    "type": "Incident Type",
+    "types": {
+      "Incident": "Safety Incident",
+      "Near Miss": "Near Miss",
+      "Unsafe Condition": "Unsafe Condition",
+      "Unsafe Act": "Unsafe Act",
+      "Safety Observation": "Safety Observation"
+    },
+    "severity": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High",
+      "Critical": "Critical"
+    },
+    "status": {
+      "Open": "Open",
+      "In Progress": "In Progress",
+      "Resolved": "Resolved"
+    },
+    "photo": "Photo Evidence",
+    "submit": "Submit Incident Report",
+    "submitting": "Submitting Report...",
+    "clearDraft": "Clear Saved Draft",
+    "reportPage": "LOG SAFETY INCIDENT",
+    "reportSubtitle": "Every incident or near miss reported prevents future accidents."
+  },
+  "ppe": {
+    "title": "PPE Compliance Check",
+    "subtitle": "Please confirm which Personal Protective Equipment you were wearing at the time of the incident.",
+    "helmet": "Safety Helmet",
+    "shoes": "Safety Shoes",
+    "gloves": "Hand Gloves",
+    "goggles": "Safety Goggles",
+    "jacket": "Reflective Jacket",
+    "proceed": "Proceed to Report",
+    "compliance": "PPE Worn"
+  },
+  "permit": {
+    "title": "Permit to Work",
+    "demoLabel": "Demo Module — simulated workflow for prototype purposes",
+    "requestNew": "Request New Permit",
+    "types": {
+      "Hot Work": "Hot Work",
+      "Confined Space": "Confined Space",
+      "Electrical": "Electrical",
+      "Working at Height": "Working at Height"
+    },
+    "status": {
+      "Pending": "Pending",
+      "Approved": "Approved",
+      "Rejected": "Rejected",
+      "Expired": "Expired"
+    },
+    "validFrom": "Valid From",
+    "validTo": "Valid To",
+    "precautions": "Safety Precautions",
+    "workDescription": "Work Description",
+    "requestedBy": "Requested By",
+    "approvedBy": "Approved By"
+  },
+  "calendar": {
+    "title": "Safety Calendar",
+    "addEvent": "Add Event",
+    "eventTypes": {
+      "Fire Drill": "Fire Drill",
+      "Audit": "Audit",
+      "Toolbox Talk": "Toolbox Talk",
+      "Training": "Training"
+    },
+    "today": "Today",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "analytics": {
+    "title": "SAFETY ANALYTICS & INSIGHTS",
+    "totalIncidents": "Total Incidents",
+    "openCases": "Open Cases",
+    "resolved": "Resolved",
+    "criticalRisk": "Critical Risk",
+    "deptChart": "Incidents by Department",
+    "trendChart": "6-Month Incident Trend",
+    "severityDist": "Severity Distribution",
+    "statusDist": "Status Distribution",
+    "leaderboard": "Department Safety Leaderboard",
+    "zeroHarm": "Zero Harm Progress",
+    "daysSinceCritical": "Days Since Last Critical",
+    "thisMonth": "This Month",
+    "lastMonth": "Last Month",
+    "resolved48h": "Resolved Within 48h",
+    "ifr": "IFR",
+    "ltifr": "LTIFR",
+    "manHours": "Man-Hours / Month"
+  },
+  "dashboard": {
+    "greeting": "Welcome back",
+    "myIncidents": "My Incidents",
+    "quickReport": "Quick Report",
+    "safetyScore": "Safety Score",
+    "totalReported": "Total Reported",
+    "open": "Open",
+    "resolved": "Resolved",
+    "inProgress": "In Progress"
+  },
+  "language": {
+    "en": "EN",
+    "hi": "हिं"
+  }
+}
